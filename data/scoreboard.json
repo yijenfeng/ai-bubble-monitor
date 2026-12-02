@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "version": "V4.1",
-  "score": 59,
+  "score": 60,
   "status": "WATCH",
   "pillars": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "name": "Bubble Signals",
-      "score": 30
+      "score": 36
     }
   ],
   "fundamentals": [
@@ -126,69 +126,69 @@
   "market": [
     {
       "ticker": "QQQ",
-      "price": 658.15,
-      "day_pct": 1.1,
-      "drawdown_52w_pct": -13.36
+      "price": 668.32,
+      "day_pct": -0.25,
+      "drawdown_52w_pct": -12.02
     },
     {
       "ticker": "SOXX",
-      "price": 137.91,
-      "day_pct": 2.86,
-      "drawdown_52w_pct": -36.84
+      "price": 142.59,
+      "day_pct": -1.57,
+      "drawdown_52w_pct": -34.69
     },
     {
       "ticker": "NVDA",
-      "price": 152.55,
-      "day_pct": 1.37,
-      "drawdown_52w_pct": -36.24
+      "price": 152.14,
+      "day_pct": -2.89,
+      "drawdown_52w_pct": -36.41
     },
     {
       "ticker": "MSFT",
-      "price": 487.2,
-      "day_pct": -1.15,
-      "drawdown_52w_pct": -12.34
+      "price": 475.01,
+      "day_pct": -0.09,
+      "drawdown_52w_pct": -14.54
     },
     {
       "ticker": "AMZN",
-      "price": 258.74,
-      "day_pct": 1.82,
-      "drawdown_52w_pct": -8.9
+      "price": 262.61,
+      "day_pct": 0.05,
+      "drawdown_52w_pct": -7.54
     },
     {
       "ticker": "GOOGL",
-      "price": 295.16,
-      "day_pct": 7.35,
-      "drawdown_52w_pct": -26.69
+      "price": 293.7,
+      "day_pct": -2.09,
+      "drawdown_52w_pct": -27.05
     },
     {
       "ticker": "META",
-      "price": 633.47,
-      "day_pct": 0.72,
-      "drawdown_52w_pct": -18.53
+      "price": 646.9,
+      "day_pct": -0.17,
+      "drawdown_52w_pct": -16.81
     },
     {
       "ticker": "CRWV",
-      "price": 47.96,
-      "day_pct": 8.63,
-      "drawdown_52w_pct": -65.24
+      "price": 52.65,
+      "day_pct": 3.17,
+      "drawdown_52w_pct": -61.84
     },
     {
       "ticker": "NBIS",
-      "price": 95.33,
-      "day_pct": 6.56,
-      "drawdown_52w_pct": -66.75
+      "price": 103.74,
+      "day_pct": 0.1,
+      "drawdown_52w_pct": -63.81
     },
     {
       "ticker": "^TNX",
-      "price": 4.92,
-      "day_pct": -0.26,
-      "drawdown_52w_pct": -7.31
+      "price": 5.07,
+      "day_pct": 0.28,
+      "drawdown_52w_pct": -4.58
     },
     {
       "ticker": "^SOX",
-      "price": 9438.71,
-      "day_pct": 2.74,
-      "drawdown_52w_pct": -35.5
+      "price": 9723.1,
+      "day_pct": -1.62,
+      "drawdown_52w_pct": -33.56
     },
     {
       "ticker": "^TWII",
@@ -204,9 +204,9 @@
     },
     {
       "ticker": "TSM",
-      "price": 365.37,
-      "day_pct": 3.4,
-      "drawdown_52w_pct": -24.79
+      "price": 373.32,
+      "day_pct": -1.32,
+      "drawdown_52w_pct": -23.15
     }
   ],
   "history": [
@@ -380,6 +380,11 @@
       "date": "2026-12-01",
       "score": 59,
       "burst": 86
+    },
+    {
+      "date": "2026-12-02",
+      "score": 60,
+      "burst": 84
     }
   ],
   "sources": [
@@ -432,20 +437,20 @@
       "url": "https://www.nber.org/papers/w21486"
     }
   ],
-  "market_updated_utc": "2026-12-01T11:06:01.352331+00:00",
+  "market_updated_utc": "2026-12-02T17:44:24.666362+00:00",
   "research": {
     "note": "indicators 為人工查證（附來源與資料日）；auto 與 series 由 GitHub Actions 每個平日自動更新。",
     "auto": {
       "sox_drawdown": {
         "peak": 14634.72,
         "peak_date": "2026-06-22",
-        "last": 9438.71,
-        "last_date": "2026-11-30",
-        "dd_pct": 35.5
+        "last": 9723.1,
+        "last_date": "2026-12-02",
+        "dd_pct": 33.6
       },
-      "sox_2y_return_pct": 86.7,
-      "spx_2y_return_pct": 21.5,
-      "sox_2y_excess_pct": 65.2,
+      "sox_2y_return_pct": 92.3,
+      "spx_2y_return_pct": 22.7,
+      "sox_2y_excess_pct": 69.6,
       "window_start": "2024-12-02",
       "twii_drawdown": {
         "peak": 49822.55,
@@ -455,18 +460,10 @@
         "dd_pct": 16.6
       },
       "twii_2y_return_pct": 82.7,
-      "updated_utc": "2026-12-01T11:06:01.352076+00:00"
+      "updated_utc": "2026-12-02T17:44:24.666184+00:00"
     },
     "series": {
       "SOX": [
-        [
-          "2025-11-17",
-          6705.74
-        ],
-        [
-          "2025-11-18",
-          6551.03
-        ],
         [
           "2025-11-19",
           6670.03
@@ -1498,6 +1495,14 @@
         [
           "2026-11-30",
           9438.71
+        ],
+        [
+          "2026-12-01",
+          9883.19
+        ],
+        [
+          "2026-12-02",
+          9723.1
         ]
       ],
       "TWII": [
@@ -2965,19 +2970,19 @@
       }
     ],
     "burst": {
-      "score": 86,
+      "score": 84,
       "parts": [
         {
           "id": "sox_drawdown",
           "name": "費城半導體指數",
-          "dd_pct": 35.5,
+          "dd_pct": 33.6,
           "crash_pct": 40,
           "peak": 14634.72,
           "peak_date": "2026-06-22",
-          "last": 9438.71,
-          "last_date": "2026-11-30",
+          "last": 9723.1,
+          "last_date": "2026-12-02",
           "jst_turned": true,
-          "progress": 89
+          "progress": 84
         },
         {
           "id": "twii_drawdown",
@@ -3266,14 +3271,28 @@
     ],
     "signals": [
       {
+        "id": "psy_sox",
+        "group": "price",
+        "name": "費城半導體相對 S&P 500 爆炸性（BSADF）",
+        "value": 0.422,
+        "warn": 0.401,
+        "hot": 0.61,
+        "unit": "",
+        "asof": "2026-11-30",
+        "basis": "PSY (2015)：超過 90%／95% 蒙地卡羅臨界值",
+        "source": "Yahoo Finance via yfinance（^SOX、^GSPC 週收盤）",
+        "status": 1,
+        "explosive_since": null
+      },
+      {
         "id": "gsy_sox",
         "group": "price",
         "name": "費城半導體兩年報酬（扣 S&P 500）",
-        "value": 65.2,
+        "value": 69.6,
         "warn": 100,
         "hot": 150,
         "unit": "%",
-        "asof": "2026-11-30",
+        "asof": "2026-12-02",
         "basis": "GSY (2019)：≥100% 時兩年內崩跌機率 53%，≥150% 時 80%",
         "source": "Yahoo Finance via yfinance（自動）",
         "status": 0
@@ -3289,20 +3308,6 @@
         "asof": "2026-09",
         "basis": "PSY (2015)：超過 90%／95% 蒙地卡羅臨界值",
         "source": "https://www.thetrading.tools/data/indicators/shiller-cape.csv",
-        "status": 0,
-        "explosive_since": null
-      },
-      {
-        "id": "psy_sox",
-        "group": "price",
-        "name": "費城半導體相對 S&P 500 爆炸性（BSADF）",
-        "value": 0.375,
-        "warn": 0.401,
-        "hot": 0.61,
-        "unit": "",
-        "asof": "2026-11-30",
-        "basis": "PSY (2015)：超過 90%／95% 蒙地卡羅臨界值",
-        "source": "Yahoo Finance via yfinance（^SOX、^GSPC 週收盤）",
         "status": 0,
         "explosive_since": null
       },
@@ -3391,7 +3396,7 @@
         "name": "價格急漲與爆炸性",
         "weight": 0.35,
         "n": 3,
-        "score": 0
+        "score": 17
       },
       {
         "id": "credit",
@@ -3427,7 +3432,7 @@
         "median": 16.61,
         "since": "1881-01",
         "source": "https://www.thetrading.tools/data/indicators/shiller-cape.csv",
-        "updated_utc": "2026-12-01T11:06:01.840844+00:00"
+        "updated_utc": "2026-12-02T17:44:25.065750+00:00"
       },
       "psy_sp500_pd": {
         "label": "S&P 500 價格／股利比（月，1871 起）",
@@ -4889,7 +4894,7 @@
           ]
         ],
         "source": "https://www.thetrading.tools/data/indicators/shiller-cape.csv",
-        "updated_utc": "2026-12-01T11:06:01.840844+00:00"
+        "updated_utc": "2026-12-02T17:44:25.065750+00:00"
       },
       "equity_gap": {
         "value": 25.6,
@@ -5138,7 +5143,7 @@
         ],
         "method": "實質 S&P 500（Shiller CPI 平減）年平均，當年以最新月份代入；單邊 HP 濾波 λ=1600，至少 20 年資料",
         "source": "https://www.thetrading.tools/data/indicators/shiller-cape.csv",
-        "updated_utc": "2026-12-01T11:06:01.840844+00:00"
+        "updated_utc": "2026-12-02T17:44:25.065750+00:00"
       },
       "credit_gap_us": {
         "value": -11.32,
@@ -5728,7 +5733,7 @@
           ]
         ],
         "source": "https://stats.bis.org/api/v1/data/WS_CREDIT_GAP/Q.US.P.A.C/all?format=csv",
-        "updated_utc": "2026-12-01T11:06:02.267711+00:00"
+        "updated_utc": "2026-12-02T17:44:25.760357+00:00"
       },
       "margin_yoy_us": {
         "value": 46.6,
@@ -6325,11 +6330,11 @@
           ]
         ],
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOGZ1FL663067003Q",
-        "updated_utc": "2026-12-01T11:06:02.456719+00:00"
+        "updated_utc": "2026-12-02T17:44:26.075986+00:00"
       },
       "psy_sox_rel": {
         "label": "費城半導體／S&P 500 價格比（週）",
-        "stat": 0.375,
+        "stat": 0.422,
         "cv90": 0.401,
         "cv95": 0.61,
         "T": 1701,
@@ -7383,19 +7388,19 @@
           ],
           [
             "2026-11-30",
-            0.375
+            0.422
           ]
         ],
         "source": "Yahoo Finance via yfinance（^SOX、^GSPC 週收盤）",
-        "updated_utc": "2026-12-01T11:06:03.331429+00:00"
+        "updated_utc": "2026-12-02T17:44:26.767364+00:00"
       },
       "tw_margin_balance": {
-        "value": 4310.6,
-        "asof": "2026-11-30",
+        "value": 4341.8,
+        "asof": "2026-12-02",
         "unit": "億元",
         "source": "https://www.twse.com.tw/zh/trading/margin/mi-margn.html",
-        "yoy": 35.9,
-        "updated_utc": "2026-12-01T11:06:16.483184+00:00"
+        "yoy": 35.8,
+        "updated_utc": "2026-12-02T17:44:31.891162+00:00"
       },
       "cape_chart": {
         "series": [
@@ -7553,7 +7558,7 @@
           ]
         ],
         "source": "https://www.thetrading.tools/data/indicators/shiller-cape.csv",
-        "updated_utc": "2026-12-01T11:06:01.840844+00:00"
+        "updated_utc": "2026-12-02T17:44:25.065750+00:00"
       }
     },
     "indicators_auto_status": {
