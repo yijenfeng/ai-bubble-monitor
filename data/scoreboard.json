@@ -33,38 +33,76 @@
     {
       "ticker": "MSFT",
       "company": "Microsoft",
-      "period": "FY26 Q4",
-      "revenue_b": 90,
-      "revenue_yoy": 18,
-      "ai_metric": "Azure +43%",
-      "ocf_b": 55.4,
-      "fcf_b": 19.6,
-      "capex_b": 35.8,
-      "risk": 38
+      "period": "FY27 Q1",
+      "revenue_b": 92.279,
+      "revenue_yoy": 19,
+      "ai_metric": "Azure +48%（FY27 Q1 重編口徑）",
+      "ocf_b": 58,
+      "fcf_b": 18.633,
+      "capex_b": 39.367,
+      "risk": null,
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "announced": "2026-10-28",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+      "capex_definition": "現金購置不動產及設備；不含新增融資租賃與融資租賃本金",
+      "cloud_growth_yoy": 48,
+      "cloud_metric_source": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/metrics",
+      "cloud_revenue_b": 63.9,
+      "cloud_revenue_definition": "Microsoft Cloud，非 Azure 單獨營收",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備；不扣租賃本金",
+      "risk_note": "原風險分數未有可重現財報評分公式；本次改用有依據的文字判讀"
     },
     {
       "ticker": "AMZN",
       "company": "Amazon",
-      "period": "2026 Q2 / TTM CF",
-      "revenue_b": 200.6,
-      "revenue_yoy": 20,
-      "ai_metric": "AWS +37%",
-      "ocf_b": 161.4,
-      "fcf_b": -7.6,
-      "capex_b": 169,
-      "risk": 76
+      "period": "2026 Q3",
+      "revenue_b": 201.944,
+      "revenue_yoy": 12,
+      "ai_metric": "AWS $45.984B / +39.3%",
+      "ocf_b": 42.422,
+      "fcf_b": -33.456,
+      "capex_b": 75.878,
+      "risk": null,
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "announced": "2026-10-29",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
+      "cloud_revenue_b": 45.984,
+      "cloud_growth_yoy": 39.3,
+      "capex_definition": "現金購置不動產及設備，扣除出售收入及獎勵；不扣融資租賃本金",
+      "cash_flow_note": "單季；FCF=OCF−現金淨資本支出；非 TTM",
+      "calculation_note": null,
+      "risk_note": "原風險分數未有可重現財報評分公式；本次改用有依據的文字判讀"
     },
     {
       "ticker": "META",
       "company": "Meta",
-      "period": "2026 Q2",
-      "revenue_b": 60.8,
-      "revenue_yoy": 28,
-      "ai_metric": "AI ads/products",
-      "ocf_b": 31.86,
-      "fcf_b": 0.784,
-      "capex_b": 31.08,
-      "risk": 73
+      "period": "2026 Q3",
+      "revenue_b": 64.601,
+      "revenue_yoy": 26,
+      "ai_metric": "廣告曝光 +10% / 單價 +14%；AI 營收未獨立披露",
+      "ocf_b": 32.786,
+      "fcf_b": -2.12,
+      "capex_b": 34.906,
+      "risk": null,
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "announced": "2026-10-21",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
+      "cash_capex_b": 33.942,
+      "finance_lease_principal_b": 0.964,
+      "ad_impression_growth": 10,
+      "ad_price_growth": 14,
+      "capex_definition": "現金購置不動產及設備，加融資租賃本金",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備−租賃本金；廣告指標並非獨立 AI 營收",
+      "risk_note": "原風險分數未有可重現財報評分公式；本次改用有依據的文字判讀"
     },
     {
       "ticker": "CRWV",
@@ -83,16 +121,25 @@
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
-      "period": "2026 Q2",
-      "revenue_b": 119.796,
-      "revenue_yoy": 24,
-      "ai_metric": "Google Cloud $24.768B · +82%",
-      "ocf_b": 39.069,
-      "fcf_b": -5.855,
-      "capex_b": 44.924,
+      "period": "2026 Q3",
+      "revenue_b": 127.577,
+      "revenue_yoy": 25,
+      "ai_metric": "Google Cloud $30.709B / +103%",
+      "ocf_b": 42.29,
+      "fcf_b": -9.065,
+      "capex_b": 51.355,
       "risk": null,
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/googexhibit991q22026.htm",
-      "cash_flow_note": "單季；FCF = OCF − CapEx"
+      "source_url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "announced": "2026-10-28",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "cloud_revenue_b": 30.709,
+      "cloud_growth_yoy": 103,
+      "capex_definition": "現金購置不動產及設備；不含新增融資租賃",
+      "risk_note": "原風險分數未有可重現財報評分公式；本次改用有依據的文字判讀"
     },
     {
       "ticker": "NVDA",
@@ -198,7 +245,7 @@
     },
     {
       "ticker": "2330.TW",
-      "price": 2050.0,
+      "price": 2050,
       "day_pct": 1.99,
       "drawdown_52w_pct": -20.7
     },
@@ -480,6 +527,78 @@
     {
       "name": "Jordà, Schularick & Taylor (2015) Leveraged Bubbles",
       "url": "https://www.nber.org/papers/w21486"
+    },
+    {
+      "name": "MSFT FY26 Q2",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q2/press-release-webcast"
+    },
+    {
+      "name": "MSFT FY26 Q3",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q3/press-release-webcast"
+    },
+    {
+      "name": "MSFT FY27 Q1",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+    },
+    {
+      "name": "AMZN 2025 Q4",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/"
+    },
+    {
+      "name": "AMZN 2026 Q1",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-First-Quarter-Results/"
+    },
+    {
+      "name": "AMZN 2026 Q2",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Second-Quarter-Results/"
+    },
+    {
+      "name": "AMZN 2026 Q3",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/"
+    },
+    {
+      "name": "GOOGL 2025 Q4",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Feb/04/attachments/2025q4-alphabet-earnings-release.pdf"
+    },
+    {
+      "name": "GOOGL 2026 Q1",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Apr/29/attachments/2026q1-alphabet-earnings-release.pdf"
+    },
+    {
+      "name": "GOOGL 2026 Q2",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Jul/22/attachments/2026q2-alphabet-earnings-release.pdf"
+    },
+    {
+      "name": "GOOGL 2026 Q3",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf"
+    },
+    {
+      "name": "META 2025 Q4",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/"
+    },
+    {
+      "name": "META 2026 Q1",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-First-Quarter-2026-Results/"
+    },
+    {
+      "name": "META 2026 Q3",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
+    },
+    {
+      "name": "MSFT Q3 2026 SEC 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+    },
+    {
+      "name": "AMZN Q3 2026 SEC 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+    },
+    {
+      "name": "GOOGL Q3 2026 SEC 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+    },
+    {
+      "name": "META Q3 2026 SEC 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
     }
   ],
   "market_updated_utc": "2026-12-15T16:10:06.064368+00:00",
@@ -1103,7 +1222,7 @@
         ],
         [
           "2026-07-09",
-          12960.0
+          12960
         ],
         [
           "2026-07-10",
@@ -1203,7 +1322,7 @@
         ],
         [
           "2026-08-13",
-          12456.0
+          12456
         ],
         [
           "2026-08-14",
@@ -1211,7 +1330,7 @@
         ],
         [
           "2026-08-17",
-          12621.0
+          12621
         ],
         [
           "2026-08-18",
@@ -1283,7 +1402,7 @@
         ],
         [
           "2026-09-11",
-          11824.0
+          11824
         ],
         [
           "2026-09-14",
@@ -1339,7 +1458,7 @@
         ],
         [
           "2026-10-01",
-          12829.0
+          12829
         ],
         [
           "2026-10-02",
@@ -1415,7 +1534,7 @@
         ],
         [
           "2026-10-28",
-          11684.0
+          11684
         ],
         [
           "2026-10-29",
@@ -2361,7 +2480,7 @@
         ],
         [
           "2026-09-17",
-          46288.0
+          46288
         ],
         [
           "2026-09-18",
@@ -2923,7 +3042,7 @@
       ],
       [
         "2026-10-22",
-        46041.0
+        46041
       ]
     ],
     "capex_revenue": [
@@ -3069,7 +3188,7 @@
           ],
           [
             1982,
-            11.0
+            11
           ],
           [
             1983,
@@ -3097,7 +3216,7 @@
           ],
           [
             1989,
-            8.0
+            8
           ],
           [
             1990,
@@ -3129,7 +3248,7 @@
           ],
           [
             1997,
-            14.0
+            14
           ],
           [
             1998,
@@ -3145,7 +3264,7 @@
           ],
           [
             2001,
-            14.0
+            14
           ],
           [
             2002,
@@ -3169,7 +3288,7 @@
           ],
           [
             2007,
-            14.0
+            14
           ],
           [
             2008,
@@ -3492,7 +3611,7 @@
           "start": "2008-10",
           "last_above": "2009-04",
           "peak_date": "2009-03",
-          "peak_stat": 2.0,
+          "peak_stat": 2,
           "ongoing": false,
           "collapsed_on": "2009-05"
         },
@@ -4099,7 +4218,7 @@
           ],
           [
             "2009-03",
-            2.0
+            2
           ],
           [
             "2009-04",
@@ -4923,7 +5042,7 @@
           ],
           [
             "2026-05",
-            -0.0
+            0
           ],
           [
             "2026-06",
@@ -4959,7 +5078,7 @@
           ],
           [
             "1970",
-            -24.0
+            -24
           ],
           [
             "1971",
@@ -4967,7 +5086,7 @@
           ],
           [
             "1972",
-            -8.0
+            -8
           ],
           [
             "1973",
@@ -5047,7 +5166,7 @@
           ],
           [
             "1992",
-            22.0
+            22
           ],
           [
             "1993",
@@ -5107,7 +5226,7 @@
           ],
           [
             "2007",
-            -1.0
+            -1
           ],
           [
             "2008",
@@ -5787,8 +5906,8 @@
       "margin_yoy_us": {
         "value": 29.8,
         "asof": "2026-07-01",
-        "level_musd": 734574.0,
-        "pct": 79.0,
+        "level_musd": 734574,
+        "pct": 79,
         "p80": 30.8,
         "p95": 50.1,
         "since": "1953-01-01",
@@ -5827,11 +5946,11 @@
           ],
           [
             "1992-01-01",
-            39.0
+            39
           ],
           [
             "1992-04-01",
-            50.0
+            50
           ],
           [
             "1992-07-01",
@@ -5931,7 +6050,7 @@
           ],
           [
             "1998-07-01",
-            17.0
+            17
           ],
           [
             "1998-10-01",
@@ -5959,11 +6078,11 @@
           ],
           [
             "2000-04-01",
-            33.0
+            33
           ],
           [
             "2000-07-01",
-            35.0
+            35
           ],
           [
             "2000-10-01",
@@ -5999,11 +6118,11 @@
           ],
           [
             "2002-10-01",
-            -26.0
+            -26
           ],
           [
             "2003-01-01",
-            -17.0
+            -17
           ],
           [
             "2003-04-01",
@@ -6103,7 +6222,7 @@
           ],
           [
             "2009-04-01",
-            -47.0
+            -47
           ],
           [
             "2009-07-01",
@@ -6131,11 +6250,11 @@
           ],
           [
             "2011-01-01",
-            40.0
+            40
           ],
           [
             "2011-04-01",
-            25.0
+            25
           ],
           [
             "2011-07-01",
@@ -6159,7 +6278,7 @@
           ],
           [
             "2012-10-01",
-            12.0
+            12
           ],
           [
             "2013-01-01",
@@ -6187,7 +6306,7 @@
           ],
           [
             "2014-07-01",
-            21.0
+            21
           ],
           [
             "2014-10-01",
@@ -6195,11 +6314,11 @@
           ],
           [
             "2015-01-01",
-            8.0
+            8
           ],
           [
             "2015-04-01",
-            -2.0
+            -2
           ],
           [
             "2015-07-01",
@@ -6219,7 +6338,7 @@
           ],
           [
             "2016-07-01",
-            2.0
+            2
           ],
           [
             "2016-10-01",
@@ -6239,7 +6358,7 @@
           ],
           [
             "2017-10-01",
-            29.0
+            29
           ],
           [
             "2018-01-01",
@@ -6271,7 +6390,7 @@
           ],
           [
             "2019-10-01",
-            4.0
+            4
           ],
           [
             "2020-01-01",
@@ -6283,7 +6402,7 @@
           ],
           [
             "2020-07-01",
-            19.0
+            19
           ],
           [
             "2020-10-01",
@@ -6299,7 +6418,7 @@
           ],
           [
             "2021-07-01",
-            54.0
+            54
           ],
           [
             "2021-10-01",
@@ -6351,7 +6470,7 @@
           ],
           [
             "2024-10-01",
-            22.0
+            22
           ],
           [
             "2025-01-01",
@@ -6461,7 +6580,7 @@
           ],
           [
             "2022-04-04",
-            -0.0
+            0
           ],
           [
             "2022-04-11",
@@ -7452,7 +7571,7 @@
         "asof": "2026-12-15",
         "unit": "億元",
         "source": "https://www.twse.com.tw/zh/trading/margin/mi-margn.html",
-        "yoy": 26.0,
+        "yoy": 26,
         "updated_utc": "2026-12-15T16:10:24.729020+00:00"
       },
       "cape_chart": {
@@ -7622,5 +7741,611 @@
       "twse_margin": "ok"
     }
   },
-  "methodology_changed": "2026-10-25"
+  "methodology_changed": "2026-10-25",
+  "fundamentals_archive": [
+    {
+      "archived_on": "2026-12-16",
+      "reason": "首次季度追蹤基準；保留更新前原始值及舊風險評分",
+      "rows": [
+        {
+          "ticker": "MSFT",
+          "company": "Microsoft",
+          "period": "FY26 Q4",
+          "revenue_b": 90,
+          "revenue_yoy": 18,
+          "ai_metric": "Azure +43%",
+          "ocf_b": 55.4,
+          "fcf_b": 19.6,
+          "capex_b": 35.8,
+          "risk": 38
+        },
+        {
+          "ticker": "AMZN",
+          "company": "Amazon",
+          "period": "2026 Q2 / TTM CF",
+          "revenue_b": 200.6,
+          "revenue_yoy": 20,
+          "ai_metric": "AWS +37%",
+          "ocf_b": 161.4,
+          "fcf_b": -7.6,
+          "capex_b": 169,
+          "risk": 76
+        },
+        {
+          "ticker": "META",
+          "company": "Meta",
+          "period": "2026 Q2",
+          "revenue_b": 60.8,
+          "revenue_yoy": 28,
+          "ai_metric": "AI ads/products",
+          "ocf_b": 31.86,
+          "fcf_b": 0.784,
+          "capex_b": 31.08,
+          "risk": 73
+        },
+        {
+          "ticker": "GOOGL",
+          "company": "Alphabet / Google",
+          "period": "2026 Q2",
+          "revenue_b": 119.796,
+          "revenue_yoy": 24,
+          "ai_metric": "Google Cloud $24.768B · +82%",
+          "ocf_b": 39.069,
+          "fcf_b": -5.855,
+          "capex_b": 44.924,
+          "risk": null,
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/googexhibit991q22026.htm",
+          "cash_flow_note": "單季；FCF = OCF − CapEx"
+        }
+      ]
+    }
+  ],
+  "earnings_history": [
+    {
+      "ticker": "MSFT",
+      "period": "FY26 Q2",
+      "period_start": "2025-10-01",
+      "period_end": "2025-12-31",
+      "announced": "2026-01-28",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 81.273,
+      "revenue_yoy": 17,
+      "ocf_b": 35.758,
+      "capex_b": 29.876,
+      "fcf_b": 5.882,
+      "ai_metric": "Azure +39%（FY27 Q1 重編口徑）",
+      "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q2/press-release-webcast",
+      "capex_definition": "現金購置不動產及設備；不含新增融資租賃與融資租賃本金",
+      "cloud_growth_yoy": 39,
+      "cloud_metric_source": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/metrics",
+      "cloud_revenue_b": 51.5,
+      "cloud_revenue_definition": "Microsoft Cloud，非 Azure 單獨營收",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備；不扣租賃本金"
+    },
+    {
+      "ticker": "MSFT",
+      "period": "FY26 Q3",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "announced": "2026-04-29",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 82.886,
+      "revenue_yoy": 18,
+      "ocf_b": 46.679,
+      "capex_b": 30.876,
+      "fcf_b": 15.803,
+      "ai_metric": "Azure +40%（FY27 Q1 重編口徑）",
+      "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q3/press-release-webcast",
+      "capex_definition": "現金購置不動產及設備；不含新增融資租賃與融資租賃本金",
+      "cloud_growth_yoy": 40,
+      "cloud_metric_source": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/metrics",
+      "cloud_revenue_b": 54.5,
+      "cloud_revenue_definition": "Microsoft Cloud，非 Azure 單獨營收",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備；不扣租賃本金"
+    },
+    {
+      "ticker": "MSFT",
+      "period": "FY26 Q4",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "announced": "2026-07-29",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 90.007,
+      "revenue_yoy": 18,
+      "ocf_b": 55.441,
+      "capex_b": 35.802,
+      "fcf_b": 19.639,
+      "ai_metric": "Azure +42%（FY27 Q1 重編口徑）",
+      "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q4/press-release-webcast",
+      "capex_definition": "現金購置不動產及設備；不含新增融資租賃與融資租賃本金",
+      "cloud_growth_yoy": 42,
+      "cloud_metric_source": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/metrics",
+      "cloud_revenue_b": 59.3,
+      "cloud_revenue_definition": "Microsoft Cloud，非 Azure 單獨營收",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備；不扣租賃本金"
+    },
+    {
+      "ticker": "MSFT",
+      "period": "FY27 Q1",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "announced": "2026-10-28",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 92.279,
+      "revenue_yoy": 19,
+      "ocf_b": 58,
+      "capex_b": 39.367,
+      "fcf_b": 18.633,
+      "ai_metric": "Azure +48%（FY27 Q1 重編口徑）",
+      "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+      "capex_definition": "現金購置不動產及設備；不含新增融資租賃與融資租賃本金",
+      "cloud_growth_yoy": 48,
+      "cloud_metric_source": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/metrics",
+      "cloud_revenue_b": 63.9,
+      "cloud_revenue_definition": "Microsoft Cloud，非 Azure 單獨營收",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備；不扣租賃本金"
+    },
+    {
+      "ticker": "AMZN",
+      "period": "2025 Q4",
+      "period_start": "2025-10-01",
+      "period_end": "2025-12-31",
+      "announced": "2026-02-05",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 213.386,
+      "revenue_yoy": 14,
+      "ocf_b": 54.459,
+      "capex_b": 38.469,
+      "fcf_b": 15.99,
+      "ai_metric": "AWS $35.579B / +24%",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/",
+      "cloud_revenue_b": 35.579,
+      "cloud_growth_yoy": 24,
+      "capex_definition": "現金購置不動產及設備，扣除出售收入及獎勵；不扣融資租賃本金",
+      "cash_flow_note": "單季；FCF=OCF−現金淨資本支出；非 TTM",
+      "calculation_note": "Q4 現金流由 Q3 2026 附表 TTM 減 2026 年前九月：OCF=168.300−113.841；CapEx=210.657−(175.670−3.482)。"
+    },
+    {
+      "ticker": "AMZN",
+      "period": "2026 Q1",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "announced": "2026-04-29",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 181.519,
+      "revenue_yoy": 17,
+      "ocf_b": 26.032,
+      "capex_b": 43.234,
+      "fcf_b": -17.202,
+      "ai_metric": "AWS $37.587B / +28%",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-First-Quarter-Results/",
+      "cloud_revenue_b": 37.587,
+      "cloud_growth_yoy": 28,
+      "capex_definition": "現金購置不動產及設備，扣除出售收入及獎勵；不扣融資租賃本金",
+      "cash_flow_note": "單季；FCF=OCF−現金淨資本支出；非 TTM",
+      "calculation_note": null
+    },
+    {
+      "ticker": "AMZN",
+      "period": "2026 Q2",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "announced": "2026-07-30",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 200.606,
+      "revenue_yoy": 20,
+      "ocf_b": 45.387,
+      "capex_b": 53.076,
+      "fcf_b": -7.689,
+      "ai_metric": "AWS $42.232B / +37%",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Second-Quarter-Results/",
+      "cloud_revenue_b": 42.232,
+      "cloud_growth_yoy": 37,
+      "capex_definition": "現金購置不動產及設備，扣除出售收入及獎勵；不扣融資租賃本金",
+      "cash_flow_note": "單季；FCF=OCF−現金淨資本支出；非 TTM",
+      "calculation_note": null
+    },
+    {
+      "ticker": "AMZN",
+      "period": "2026 Q3",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "announced": "2026-10-29",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 201.944,
+      "revenue_yoy": 12,
+      "ocf_b": 42.422,
+      "capex_b": 75.878,
+      "fcf_b": -33.456,
+      "ai_metric": "AWS $45.984B / +39.3%",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
+      "cloud_revenue_b": 45.984,
+      "cloud_growth_yoy": 39.3,
+      "capex_definition": "現金購置不動產及設備，扣除出售收入及獎勵；不扣融資租賃本金",
+      "cash_flow_note": "單季；FCF=OCF−現金淨資本支出；非 TTM",
+      "calculation_note": null
+    },
+    {
+      "ticker": "GOOGL",
+      "period": "2025 Q4",
+      "period_start": "2025-10-01",
+      "period_end": "2025-12-31",
+      "announced": "2026-02-04",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 113.828,
+      "revenue_yoy": 18,
+      "ocf_b": 52.402,
+      "capex_b": 27.851,
+      "fcf_b": 24.551,
+      "ai_metric": "Google Cloud $17.664B / +48%",
+      "source_url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Feb/04/attachments/2025q4-alphabet-earnings-release.pdf",
+      "cloud_revenue_b": 17.664,
+      "cloud_growth_yoy": 48,
+      "capex_definition": "現金購置不動產及設備；不含新增融資租賃",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備"
+    },
+    {
+      "ticker": "GOOGL",
+      "period": "2026 Q1",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "announced": "2026-04-29",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 109.896,
+      "revenue_yoy": 22,
+      "ocf_b": 45.79,
+      "capex_b": 35.674,
+      "fcf_b": 10.116,
+      "ai_metric": "Google Cloud $20.028B / +63%",
+      "source_url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Apr/29/attachments/2026q1-alphabet-earnings-release.pdf",
+      "cloud_revenue_b": 20.028,
+      "cloud_growth_yoy": 63,
+      "capex_definition": "現金購置不動產及設備；不含新增融資租賃",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備"
+    },
+    {
+      "ticker": "GOOGL",
+      "period": "2026 Q2",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "announced": "2026-07-22",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 119.796,
+      "revenue_yoy": 24,
+      "ocf_b": 39.069,
+      "capex_b": 44.924,
+      "fcf_b": -5.855,
+      "ai_metric": "Google Cloud $24.768B / +82%",
+      "source_url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Jul/22/attachments/2026q2-alphabet-earnings-release.pdf",
+      "cloud_revenue_b": 24.768,
+      "cloud_growth_yoy": 82,
+      "capex_definition": "現金購置不動產及設備；不含新增融資租賃",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備"
+    },
+    {
+      "ticker": "GOOGL",
+      "period": "2026 Q3",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "announced": "2026-10-28",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 127.577,
+      "revenue_yoy": 25,
+      "ocf_b": 42.29,
+      "capex_b": 51.355,
+      "fcf_b": -9.065,
+      "ai_metric": "Google Cloud $30.709B / +103%",
+      "source_url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf",
+      "cloud_revenue_b": 30.709,
+      "cloud_growth_yoy": 103,
+      "capex_definition": "現金購置不動產及設備；不含新增融資租賃",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備"
+    },
+    {
+      "ticker": "META",
+      "period": "2025 Q4",
+      "period_start": "2025-10-01",
+      "period_end": "2025-12-31",
+      "announced": "2026-01-28",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 59.893,
+      "revenue_yoy": 24,
+      "ocf_b": 36.214,
+      "capex_b": 22.137,
+      "fcf_b": 14.077,
+      "ai_metric": "廣告曝光 +18% / 單價 +6%；AI 營收未獨立披露",
+      "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/",
+      "cash_capex_b": 21.383,
+      "finance_lease_principal_b": 0.754,
+      "ad_impression_growth": 18,
+      "ad_price_growth": 6,
+      "capex_definition": "現金購置不動產及設備，加融資租賃本金",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備−租賃本金；廣告指標並非獨立 AI 營收"
+    },
+    {
+      "ticker": "META",
+      "period": "2026 Q1",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "announced": "2026-04-29",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 56.311,
+      "revenue_yoy": 33,
+      "ocf_b": 32.226,
+      "capex_b": 19.84,
+      "fcf_b": 12.386,
+      "ai_metric": "廣告曝光 +19% / 單價 +12%；AI 營收未獨立披露",
+      "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-First-Quarter-2026-Results/",
+      "cash_capex_b": 18.997,
+      "finance_lease_principal_b": 0.843,
+      "ad_impression_growth": 19,
+      "ad_price_growth": 12,
+      "capex_definition": "現金購置不動產及設備，加融資租賃本金",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備−租賃本金；廣告指標並非獨立 AI 營收"
+    },
+    {
+      "ticker": "META",
+      "period": "2026 Q2",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "announced": "2026-07-29",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 60.801,
+      "revenue_yoy": 28,
+      "ocf_b": 31.862,
+      "capex_b": 31.078,
+      "fcf_b": 0.784,
+      "ai_metric": "廣告曝光 +14% / 單價 +12%；AI 營收未獨立披露",
+      "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Second-Quarter-2026-Results/",
+      "cash_capex_b": 30.116,
+      "finance_lease_principal_b": 0.962,
+      "ad_impression_growth": 14,
+      "ad_price_growth": 12,
+      "capex_definition": "現金購置不動產及設備，加融資租賃本金",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備−租賃本金；廣告指標並非獨立 AI 營收"
+    },
+    {
+      "ticker": "META",
+      "period": "2026 Q3",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "announced": "2026-10-21",
+      "cash_flow_basis": "quarter",
+      "unit": "USD billions",
+      "revenue_b": 64.601,
+      "revenue_yoy": 26,
+      "ocf_b": 32.786,
+      "capex_b": 34.906,
+      "fcf_b": -2.12,
+      "ai_metric": "廣告曝光 +10% / 單價 +14%；AI 營收未獨立披露",
+      "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
+      "cash_capex_b": 33.942,
+      "finance_lease_principal_b": 0.964,
+      "ad_impression_growth": 10,
+      "ad_price_growth": 14,
+      "capex_definition": "現金購置不動產及設備，加融資租賃本金",
+      "cash_flow_note": "單季；FCF=OCF−現金購置設備−租賃本金；廣告指標並非獨立 AI 營收"
+    }
+  ],
+  "earnings_tracking": {
+    "baseline_date": "2026-12-16",
+    "last_verified_date": "2026-12-16",
+    "processed": [
+      {
+        "ticker": "MSFT",
+        "period_end": "2025-12-31",
+        "announced": "2026-01-28",
+        "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q2/press-release-webcast"
+      },
+      {
+        "ticker": "MSFT",
+        "period_end": "2026-03-31",
+        "announced": "2026-04-29",
+        "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q3/press-release-webcast"
+      },
+      {
+        "ticker": "MSFT",
+        "period_end": "2026-06-30",
+        "announced": "2026-07-29",
+        "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q4/press-release-webcast"
+      },
+      {
+        "ticker": "MSFT",
+        "period_end": "2026-09-30",
+        "announced": "2026-10-28",
+        "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+      },
+      {
+        "ticker": "AMZN",
+        "period_end": "2025-12-31",
+        "announced": "2026-02-05",
+        "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/"
+      },
+      {
+        "ticker": "AMZN",
+        "period_end": "2026-03-31",
+        "announced": "2026-04-29",
+        "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-First-Quarter-Results/"
+      },
+      {
+        "ticker": "AMZN",
+        "period_end": "2026-06-30",
+        "announced": "2026-07-30",
+        "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Second-Quarter-Results/"
+      },
+      {
+        "ticker": "AMZN",
+        "period_end": "2026-09-30",
+        "announced": "2026-10-29",
+        "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/"
+      },
+      {
+        "ticker": "GOOGL",
+        "period_end": "2025-12-31",
+        "announced": "2026-02-04",
+        "source_url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Feb/04/attachments/2025q4-alphabet-earnings-release.pdf"
+      },
+      {
+        "ticker": "GOOGL",
+        "period_end": "2026-03-31",
+        "announced": "2026-04-29",
+        "source_url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Apr/29/attachments/2026q1-alphabet-earnings-release.pdf"
+      },
+      {
+        "ticker": "GOOGL",
+        "period_end": "2026-06-30",
+        "announced": "2026-07-22",
+        "source_url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Jul/22/attachments/2026q2-alphabet-earnings-release.pdf"
+      },
+      {
+        "ticker": "GOOGL",
+        "period_end": "2026-09-30",
+        "announced": "2026-10-28",
+        "source_url": "https://s206.q4cdn.com/479360582/files/doc_news/2026/Oct/28/attachments/2026q3-alphabet-earnings-release.pdf"
+      },
+      {
+        "ticker": "META",
+        "period_end": "2025-12-31",
+        "announced": "2026-01-28",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/"
+      },
+      {
+        "ticker": "META",
+        "period_end": "2026-03-31",
+        "announced": "2026-04-29",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-First-Quarter-2026-Results/"
+      },
+      {
+        "ticker": "META",
+        "period_end": "2026-06-30",
+        "announced": "2026-07-29",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Second-Quarter-2026-Results/"
+      },
+      {
+        "ticker": "META",
+        "period_end": "2026-09-30",
+        "announced": "2026-10-21",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
+      }
+    ],
+    "total_score_note": "58 / WATCH 為既有模型結果，不代表本次財報的重算：財報未連動至五個既有人工柱分數。此次僅更新財報與文字判讀。",
+    "units": "USD billions；除另標示 TTM 或 YTD，均為單季",
+    "method_notes": [
+      "MSFT Azure 四季採 FY27 Q1 metrics 重編口徑 39%、40%、42%、48%；原 FY26 Q4 Azure and other cloud services 為43%，不能視為同口徑更正。",
+      "現金資本支出、新增融資租賃資產與租賃本金為三個不同流量，不重複加總。META 的 CapEx 與 FCF 扣租賃本金，其餘三家主列不扣。",
+      "獨立 AI 營收不可由雲端營收替代。Microsoft 曾公布 AI 年化營收 run rate（FY26 Q3 $37B）但非單季實現營收；其餘公司 AI 獨立季度營收未披露。",
+      "Q3 2026 META 九月累計與前兩季單季加總在營收及 OCF 各差 $0.001B；保留各季官方公告原值，TTM若採累計公式需另標來源差異。"
+    ],
+    "sec_sources": {
+      "MSFT": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "AMZN": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "GOOGL": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "META": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+    },
+    "ttm": [
+      {
+        "ticker": "MSFT",
+        "period_start": "2025-10-01",
+        "period_end": "2026-09-30",
+        "ocf_b": 195.878,
+        "capex_b": 135.921,
+        "fcf_b": 59.957,
+        "basis": "最近四個單季加總"
+      },
+      {
+        "ticker": "AMZN",
+        "period_start": "2025-10-01",
+        "period_end": "2026-09-30",
+        "ocf_b": 168.3,
+        "capex_b": 210.657,
+        "fcf_b": -42.357,
+        "basis": "官方 Q3 TTM 淨現金資本支出口徑"
+      },
+      {
+        "ticker": "GOOGL",
+        "period_start": "2025-10-01",
+        "period_end": "2026-09-30",
+        "ocf_b": 179.551,
+        "capex_b": 159.804,
+        "fcf_b": 19.747,
+        "basis": "官方 Q3 TTM"
+      },
+      {
+        "ticker": "META",
+        "period_start": "2025-10-01",
+        "period_end": "2026-09-30",
+        "ocf_b": 133.087,
+        "capex_b": 107.961,
+        "fcf_b": 25.126,
+        "basis": "Q4 2025 單季 + Q3 2026 九月累計；與四季原始單季加總差0.001B"
+      }
+    ],
+    "analysis": [
+      {
+        "ticker": "MSFT",
+        "signal": "警戒：需求強，投資增速更快",
+        "text": "最新單季現金資本支出年增103.0%，營收年增19%，OCF年增28.7%；FCF為18.633B，較上年25.663B減27.4%。Azure同口徑增速由39%升至48%，尚無需求崩落證據。"
+      },
+      {
+        "ticker": "AMZN",
+        "signal": "高壓：現金缺口擴大",
+        "text": "AWS增速24%→28%→37%→39.3%，TTM淨資本支出年增81.7%，快於OCF的28.8%；TTM FCF由2025Q4的11.194B轉為−42.357B。Q3淨資本支出75.878B，OCF42.422B，覆蓋率55.9%。Prime Day移至Q2，不能將Q3整體營收放緩全歸因於AI。"
+      },
+      {
+        "ticker": "GOOGL",
+        "signal": "高壓：連兩季FCF為負",
+        "text": "Cloud增速48%→63%→82%→103%，需求強；CapEx由27.851B升至51.355B，同期間營收113.828B升至127.577B。Q3 OCF只覆蓋CapEx的82.4%。Q3現金流另受TPU庫存及5.2B歐盟罰款支付影響，不能全歸因於AI回收不佳。 Q3 CapEx年增114.4%，OCF年減12.6%，營收年增25%。"
+      },
+      {
+        "ticker": "META",
+        "signal": "高壓：變現增速放緩、投資增加",
+        "text": "營收年增24%→33%→28%→26%，CapEx（含本金）22.137B→19.840B→31.078B→34.906B，FCF跌至−2.120B。Q3 OCF年增9.3%，CapEx（含本金）年增80.2%。Q3營業利益率20%含9.89B法律費用，不能全歸因於AI成本。廣告曝光與單價不是AI獨立收入。"
+      }
+    ],
+    "unknowns": [
+      "四家未提供足以互相比較的整體 GPU／資料中心利用率及 AI 專案投資報酬率。",
+      "高速雲端成長支持需求存在，但不能單靠營收增長確認新增資本支出已獲足夠回報。"
+    ],
+    "conclusion": "資本支出與現金回收的落差擴大，屬潛在過度投資警訊；目前雲端成長加速，不能據此斷言泡沫已破裂。",
+    "lease_detail_latest": [
+      {
+        "ticker": "MSFT",
+        "cash_capex_b": 39.367,
+        "finance_lease_principal_b": 1,
+        "new_finance_lease_assets_b": 5.192,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+      },
+      {
+        "ticker": "AMZN",
+        "cash_capex_gross_b": 77.259,
+        "sales_and_incentives_b": 1.381,
+        "cash_capex_net_b": 75.878,
+        "finance_lease_principal_b": 0.433,
+        "new_finance_lease_assets_b": 1.472,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+      },
+      {
+        "ticker": "META",
+        "cash_capex_b": 33.942,
+        "finance_lease_principal_b": 0.964,
+        "capex_including_principal_b": 34.906,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+      }
+    ]
+  }
 }
