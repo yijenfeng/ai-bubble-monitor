@@ -174,6 +174,15 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
   <p class="mu" style="line-height:1.6">金額單位：十億美元（B）。依各列標示期間；新增公司現金流採單季財報。FCF 定義依公司披露。Risk 為自訂指標，新增公司尚未評分，顯示「待評估」。</p>
   <div class="tbl"><table class="wide"><thead><tr><th>Company</th><th>Period</th><th>Revenue</th><th>YoY</th><th>AI / Cloud</th><th>OCF</th><th>FCF</th><th>CapEx</th><th>Risk</th></tr></thead><tbody id="fund"></tbody></table></div>
 
+  <h2>Quarterly Earnings · 四季財報基準</h2>
+  <p class="mu" id="earningsDate"></p>
+  <p class="mu">金額為十億美元，均為單季；營收成長為年增率。Meta CapEx 含融資租賃本金，Amazon 為扣除出售收入及獎勵後的現金淨支出。雲端營收與 AI 獨立收入不同。</p>
+  <div class="tbl"><table class="wide"><thead><tr><th>Company</th><th>財季 / 實際期間</th><th>公告日期</th><th>營收</th><th>YoY</th><th>AI / Cloud</th><th>OCF</th><th>CapEx</th><th>FCF</th><th>來源 / 口徑</th></tr></thead><tbody id="earningsHistory"></tbody></table></div>
+  <h2>TTM · 最近十二個月</h2>
+  <p class="mu">2025-10-01 至 2026-09-30。不得將本表現金流與單季營收直接相除。</p>
+  <div class="tbl"><table><thead><tr><th>Company</th><th>OCF</th><th>CapEx</th><th>FCF</th><th>計算口徑</th></tr></thead><tbody id="earningsTtm"></tbody></table></div>
+  <div class="card" id="earningsAnalysis"></div>
+
   <h2>Watch List · 觀察事件</h2>
   <div class="tbl"><table>
     <thead><tr><th>時間</th><th>事件</th><th>為何重要</th><th>狀態</th></tr></thead>
@@ -294,6 +303,19 @@ fetch('data/scoreboard.json', {cache: 'no-store'}).then((r) => { if (!r.ok) thro
   $('fund').innerHTML = d.fundamentals.map((x) => `<tr><td><b>${isUrl(x.source_url) ? `<a href="${esc(x.source_url)}" target="_blank" rel="noopener" style="color:inherit">${esc(x.company)}</a>` : esc(x.company)}</b> <span class="tk">${esc(x.ticker)}</span></td>`
     + `<td>${esc(x.period)}${x.cash_flow_note ? `<div class="pwhy">${esc(x.cash_flow_note)}</div>` : ''}</td><td>$${x.revenue_b}B</td><td>${x.revenue_yoy}%</td><td>${esc(x.ai_metric)}</td>`
     + `<td>${x.ocf_b == null ? '—' : '$' + x.ocf_b + 'B'}</td><td>${x.fcf_b == null ? '—' : '$' + x.fcf_b + 'B'}</td><td>${x.capex_b == null ? '—' : '$' + x.capex_b + 'B'}</td><td><b>${x.risk == null ? '待評估' : x.risk}</b></td></tr>`).join('');
+
+
+  const ET = d.earnings_tracking || {};
+  $('earningsDate').textContent = ET.last_verified_date ? '財報查證：' + ET.last_verified_date : '';
+  const money = (n) => n == null ? '—' : 'USD ' + Number(n).toFixed(3) + 'B';
+  $('earningsHistory').innerHTML = (d.earnings_history || []).map(x =>
+    '<tr><td>' + esc(x.ticker) + '</td><td>' + esc(x.period) + '<div class="pwhy">' + esc(x.period_start) + ' ～ ' + esc(x.period_end) + '</div></td><td>' + esc(x.announced) + '</td><td>' + money(x.revenue_b) + '</td><td>' + esc(x.revenue_yoy) + '%</td><td>' + esc(x.ai_metric) + '</td><td>' + money(x.ocf_b) + '</td><td>' + money(x.capex_b) + '</td><td>' + money(x.fcf_b) + '</td><td>' + (isUrl(x.source_url) ? '<a href="' + esc(x.source_url) + '" target="_blank" rel="noopener">官方財報</a>' : '') + '<div class="pwhy">' + esc(x.capex_definition || '') + '</div>' + (x.calculation_note ? '<div class="pwhy">' + esc(x.calculation_note) + '</div>' : '') + '</td></tr>').join('');
+  $('earningsTtm').innerHTML = (ET.ttm || []).map(x => '<tr><td>' + esc(x.ticker) + '</td><td>' + money(x.ocf_b) + '</td><td>' + money(x.capex_b) + '</td><td>' + money(x.fcf_b) + '</td><td>' + esc(x.basis) + '</td></tr>').join('');
+  $('earningsAnalysis').innerHTML = '<p><b>' + esc(ET.conclusion || '') + '</b></p>' +
+    (ET.analysis || []).map(x => '<p><b>' + esc(x.ticker) + ' · ' + esc(x.signal) + '</b><br>' + esc(x.text) + '</p>').join('') +
+    '<p class="mu">' + esc(ET.total_score_note || '') + '</p>' +
+    (ET.method_notes || []).map(x => '<p class="pwhy">' + esc(x) + '</p>').join('') +
+    (ET.unknowns || []).map(x => '<p class="pwhy">未知：' + esc(x) + '</p>').join('');
 
   $('events').innerHTML = (R.events || []).map((e) => `<tr><td class="num">${esc(e.date)}</td><td>${esc(e.event)}</td><td class="mu">${esc(e.why)}</td><td${e.status === '已發生' ? ' class="mu"' : ''}>${esc(e.status)}</td></tr>`).join('');
 
