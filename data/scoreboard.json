@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "version": "V4.1",
   "score": 58,
   "status": "WATCH",
@@ -517,6 +517,11 @@
       "date": "2026-12-25",
       "score": 58,
       "burst": 92
+    },
+    {
+      "date": "2026-12-26",
+      "score": 58,
+      "burst": 92
     }
   ],
   "sources": [
@@ -641,7 +646,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
     }
   ],
-  "market_updated_utc": "2026-12-25T02:43:06.651967+00:00",
+  "market_updated_utc": "2026-12-26T02:31:22.782326+00:00",
   "research": {
     "note": "indicators 為人工查證（附來源與資料日）；auto 與 series 由 GitHub Actions 每個平日自動更新。",
     "auto": {
@@ -664,7 +669,7 @@
         "dd_pct": 23.6
       },
       "twii_2y_return_pct": 64.5,
-      "updated_utc": "2026-12-25T02:43:06.651752+00:00"
+      "updated_utc": "2026-12-26T02:31:22.782121+00:00"
     },
     "series": {
       "SOX": [
@@ -3636,7 +3641,7 @@
         "median": 16.62,
         "since": "1881-01",
         "source": "https://www.thetrading.tools/data/indicators/shiller-cape.csv",
-        "updated_utc": "2026-12-25T02:43:07.208449+00:00"
+        "updated_utc": "2026-12-26T02:31:23.431418+00:00"
       },
       "psy_sp500_pd": {
         "label": "S&P 500 價格／股利比（月，1871 起）",
@@ -5098,7 +5103,7 @@
           ]
         ],
         "source": "https://www.thetrading.tools/data/indicators/shiller-cape.csv",
-        "updated_utc": "2026-12-25T02:43:07.208449+00:00"
+        "updated_utc": "2026-12-26T02:31:23.431418+00:00"
       },
       "equity_gap": {
         "value": 23.4,
@@ -5347,7 +5352,7 @@
         ],
         "method": "實質 S&P 500（Shiller CPI 平減）年平均，當年以最新月份代入；單邊 HP 濾波 λ=1600，至少 20 年資料",
         "source": "https://www.thetrading.tools/data/indicators/shiller-cape.csv",
-        "updated_utc": "2026-12-25T02:43:07.208449+00:00"
+        "updated_utc": "2026-12-26T02:31:23.431418+00:00"
       },
       "credit_gap_us": {
         "value": -9.41,
@@ -6542,7 +6547,7 @@
           ]
         ],
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOGZ1FL663067003Q",
-        "updated_utc": "2026-12-25T02:43:27.395570+00:00"
+        "updated_utc": "2026-12-26T02:31:43.026315+00:00"
       },
       "psy_sox_rel": {
         "label": "費城半導體／S&P 500 價格比（週）",
@@ -7604,7 +7609,7 @@
           ]
         ],
         "source": "Yahoo Finance via yfinance（^SOX、^GSPC 週收盤）",
-        "updated_utc": "2026-12-25T02:43:28.451207+00:00"
+        "updated_utc": "2026-12-26T02:31:43.894200+00:00"
       },
       "tw_margin_balance": {
         "value": 4204.0,
@@ -7612,7 +7617,7 @@
         "unit": "億元",
         "source": "https://www.twse.com.tw/zh/trading/margin/mi-margn.html",
         "yoy": 24.0,
-        "updated_utc": "2026-12-25T02:43:35.381740+00:00"
+        "updated_utc": "2026-12-26T02:31:53.347505+00:00"
       },
       "cape_chart": {
         "series": [
@@ -7770,7 +7775,7 @@
           ]
         ],
         "source": "https://www.thetrading.tools/data/indicators/shiller-cape.csv",
-        "updated_utc": "2026-12-25T02:43:07.208449+00:00"
+        "updated_utc": "2026-12-26T02:31:23.431418+00:00"
       }
     },
     "indicators_auto_status": {
